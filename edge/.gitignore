@@ -1,0 +1,4 @@
+.pio
+.vscode
+main/secrets.h
+main/emqx-ca.crt

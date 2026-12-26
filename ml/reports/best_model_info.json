@@ -1,0 +1,17 @@
+{
+    "best_model": "Random Forest",
+    "selection_metric": "Validation Macro F1 Score",
+    "validation_accuracy": 0.89,
+    "validation_f1": 0.8892120713635266,
+    "classes": [
+        "BON",
+        "MAUVAIS",
+        "MOYEN"
+    ],
+    "features": [
+        "Temperature",
+        "Humidity",
+        "Light",
+        "CO2"
+    ]
+}
